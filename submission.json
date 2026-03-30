@@ -1,0 +1,6 @@
+{
+  "prompt": "A photorealistic cinematic scene of a student sitting in a classroom, surrounded by stacks of identical question papers, confidently solving them with ease. The desk is filled with neatly solved sheets, showing repetition and mastery. However, at the center lies one slightly different question paper, and the student stares at it with visible confusion and tension. Papers are scattered around, the atmosphere feels heavy and pressurized. In parallel composition (or symbolic overlay), a highly intricate, twisted metal key lies on a workshop table, perfectly fitting into one specific lock, while many nearly identical locks remain unused around it. The key appears overly complex, clearly designed for only that one lock. Lighting is cinematic and dramatic, with sharp contrast—warm light on solved papers, cold shadows around the unsolved one. Hyper-realistic textures, shallow depth of field, emotional storytelling, National Geographic style.",
+  "model": "DALL·E 3",
+  "concept": "overfitting",
+  "metaphor": "A key designed to fit only one lock represents a model that memorizes training data but fails to generalize."
+}
